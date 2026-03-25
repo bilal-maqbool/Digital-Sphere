@@ -1,0 +1,101 @@
+task_id,task,category,priority
+1,Finish assignment,Study,High
+2,Prepare for exam,Study,High
+3,Revise notes,Study,Medium
+4,Complete homework,Study,High
+5,Read book,Study,Low
+6,Practice coding,Study,Medium
+7,Group study session,Study,Medium
+8,Submit project,Study,High
+9,Attend lecture,Study,High
+10,Solve exercises,Study,High
+11,Write notes,Study,Medium
+12,Study for quiz,Study,High
+13,Review lecture slides,Study,Medium
+14,Work on research paper,Study,High
+15,Complete lab work,Study,High
+16,Team meeting,Work,High
+17,Finish report,Work,High
+18,Email client,Work,Medium
+19,Project discussion,Work,High
+20,Code review,Work,Medium
+21,Update documentation,Work,Low
+22,Fix bugs,Work,High
+23,Deploy application,Work,High
+24,Client meeting,Work,High
+25,Prepare presentation,Work,High
+26,Send invoices,Work,Medium
+27,Schedule meeting,Work,Medium
+28,Work on project,Work,High
+29,Analyze data,Work,High
+30,Check emails,Work,Low
+31,Go to gym,Personal,Medium
+32,Watch Netflix,Personal,Low
+33,Call friend,Personal,Low
+34,Go for walk,Personal,Low
+35,Buy groceries,Personal,Medium
+36,Cook dinner,Personal,Medium
+37,Clean room,Personal,Low
+38,Family dinner,Personal,High
+39,Morning run,Personal,Medium
+40,Doctor appointment,Personal,High
+41,Meditation,Personal,Low
+42,Watch movie,Personal,Low
+43,Visit relatives,Personal,Medium
+44,Shopping,Personal,Medium
+45,Play games,Personal,Low
+46,Travel planning,Personal,Medium
+47,Attend wedding,Personal,High
+48,Relax at home,Personal,Low
+49,Go to park,Personal,Low
+50,Read magazine,Personal,Low
+51,Watch tutorial video,Study,Low
+52,Take online course,Study,Medium
+53,Prepare quiz answers,Study,High
+54,Read research article,Study,Medium
+55,Study with flashcards,Study,High
+56,Complete online assignment,Study,High
+57,Practice past papers,Study,High
+58,Visit library,Study,Low
+59,Join study group,Study,Medium
+60,Install study software,Study,Low
+61,Write project proposal,Work,High
+62,Attend training session,Work,Medium
+63,Review team performance,Work,High
+64,Update project timeline,Work,Medium
+65,Submit work report,Work,High
+66,Organize work files,Work,Low
+67,Call business partner,Work,High
+68,Plan sprint tasks,Work,High
+69,Test new feature,Work,Medium
+70,Set up work environment,Work,Low
+71,Pay electricity bill,Personal,High
+72,Book doctor appointment,Personal,High
+73,Renew passport,Personal,High
+74,Call parents,Personal,High
+75,Water the plants,Personal,Low
+76,Organize wardrobe,Personal,Low
+77,Plan birthday party,Personal,Medium
+78,Fix bicycle,Personal,Medium
+79,Go swimming,Personal,Medium
+80,Read newspaper,Personal,Low
+81,Pay rent,Personal,High
+82,Buy birthday gift,Personal,Medium
+83,Visit dentist,Personal,High
+84,Do laundry,Personal,Medium
+85,Take evening walk,Personal,Low
+86,Prepare healthy meal,Personal,Medium
+87,Charge all devices,Personal,Low
+88,Backup phone photos,Personal,Low
+89,Clean kitchen,Personal,Medium
+90,Feed the pet,Personal,High
+91,Go to market,Personal,Medium
+92,Watch documentary,Personal,Low
+93,Write in journal,Personal,Low
+94,Plan weekend trip,Personal,Low
+95,Call old friend,Personal,Medium
+96,Read self help book,Personal,Medium
+97,Do yoga,Personal,Low
+98,Declutter desk,Personal,Low
+99,Buy new shoes,Personal,Low
+100,Sign up for gym,Personal,Medium

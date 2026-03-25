@@ -1,0 +1,101 @@
+task_id,task,category,priority,cleaned_task,word_count
+1,Finish assignment,Study,High,finish assignment,2
+2,Prepare for exam,Study,High,prepare exam,3
+3,Revise notes,Study,Medium,revise notes,2
+4,Complete homework,Study,High,complete homework,2
+5,Read book,Study,Low,read book,2
+6,Practice coding,Study,Medium,practice coding,2
+7,Group study session,Study,Medium,group study session,3
+8,Submit project,Study,High,submit project,2
+9,Attend lecture,Study,High,attend lecture,2
+10,Solve exercises,Study,High,solve exercises,2
+11,Write notes,Study,Medium,write notes,2
+12,Study for quiz,Study,High,study quiz,3
+13,Review lecture slides,Study,Medium,review lecture slides,3
+14,Work on research paper,Study,High,work research paper,4
+15,Complete lab work,Study,High,complete lab work,3
+16,Team meeting,Work,High,team meeting,2
+17,Finish report,Work,High,finish report,2
+18,Email client,Work,Medium,email client,2
+19,Project discussion,Work,High,project discussion,2
+20,Code review,Work,Medium,code review,2
+21,Update documentation,Work,Low,update documentation,2
+22,Fix bugs,Work,High,fix bugs,2
+23,Deploy application,Work,High,deploy application,2
+24,Client meeting,Work,High,client meeting,2
+25,Prepare presentation,Work,High,prepare presentation,2
+26,Send invoices,Work,Medium,send invoices,2
+27,Schedule meeting,Work,Medium,schedule meeting,2
+28,Work on project,Work,High,work project,3
+29,Analyze data,Work,High,analyze data,2
+30,Check emails,Work,Low,check emails,2
+31,Go to gym,Personal,Medium,go gym,3
+32,Watch Netflix,Personal,Low,watch netflix,2
+33,Call friend,Personal,Low,call friend,2
+34,Go for walk,Personal,Low,go walk,3
+35,Buy groceries,Personal,Medium,buy groceries,2
+36,Cook dinner,Personal,Medium,cook dinner,2
+37,Clean room,Personal,Low,clean room,2
+38,Family dinner,Personal,High,family dinner,2
+39,Morning run,Personal,Medium,morning run,2
+40,Doctor appointment,Personal,High,doctor appointment,2
+41,Meditation,Personal,Low,meditation,1
+42,Watch movie,Personal,Low,watch movie,2
+43,Visit relatives,Personal,Medium,visit relatives,2
+44,Shopping,Personal,Medium,shopping,1
+45,Play games,Personal,Low,play games,2
+46,Travel planning,Personal,Medium,travel planning,2
+47,Attend wedding,Personal,High,attend wedding,2
+48,Relax at home,Personal,Low,relax home,3
+49,Go to park,Personal,Low,go park,3
+50,Read magazine,Personal,Low,read magazine,2
+51,Watch tutorial video,Study,Low,watch tutorial video,3
+52,Take online course,Study,Medium,take online course,3
+53,Prepare quiz answers,Study,High,prepare quiz answers,3
+54,Read research article,Study,Medium,read research article,3
+55,Study with flashcards,Study,High,study flashcards,3
+56,Complete online assignment,Study,High,complete online assignment,3
+57,Practice past papers,Study,High,practice past papers,3
+58,Visit library,Study,Low,visit library,2
+59,Join study group,Study,Medium,join study group,3
+60,Install study software,Study,Low,install study software,3
+61,Write project proposal,Work,High,write project proposal,3
+62,Attend training session,Work,Medium,attend training session,3
+63,Review team performance,Work,High,review team performance,3
+64,Update project timeline,Work,Medium,update project timeline,3
+65,Submit work report,Work,High,submit work report,3
+66,Organize work files,Work,Low,organize work files,3
+67,Call business partner,Work,High,call business partner,3
+68,Plan sprint tasks,Work,High,plan sprint tasks,3
+69,Test new feature,Work,Medium,test new feature,3
+70,Set up work environment,Work,Low,set work environment,4
+71,Pay electricity bill,Personal,High,pay electricity bill,3
+72,Book doctor appointment,Personal,High,book doctor appointment,3
+73,Renew passport,Personal,High,renew passport,2
+74,Call parents,Personal,High,call parents,2
+75,Water the plants,Personal,Low,water plants,3
+76,Organize wardrobe,Personal,Low,organize wardrobe,2
+77,Plan birthday party,Personal,Medium,plan birthday party,3
+78,Fix bicycle,Personal,Medium,fix bicycle,2
+79,Go swimming,Personal,Medium,go swimming,2
+80,Read newspaper,Personal,Low,read newspaper,2
+81,Pay rent,Personal,High,pay rent,2
+82,Buy birthday gift,Personal,Medium,buy birthday gift,3
+83,Visit dentist,Personal,High,visit dentist,2
+84,Do laundry,Personal,Medium,laundry,2
+85,Take evening walk,Personal,Low,take evening walk,3
+86,Prepare healthy meal,Personal,Medium,prepare healthy meal,3
+87,Charge all devices,Personal,Low,charge devices,3
+88,Backup phone photos,Personal,Low,backup phone photos,3
+89,Clean kitchen,Personal,Medium,clean kitchen,2
+90,Feed the pet,Personal,High,feed pet,3
+91,Go to market,Personal,Medium,go market,3
+92,Watch documentary,Personal,Low,watch documentary,2
+93,Write in journal,Personal,Low,write journal,3
+94,Plan weekend trip,Personal,Low,plan weekend trip,3
+95,Call old friend,Personal,Medium,call old friend,3
+96,Read self help book,Personal,Medium,read self help book,4
+97,Do yoga,Personal,Low,yoga,2
+98,Declutter desk,Personal,Low,declutter desk,2
+99,Buy new shoes,Personal,Low,buy new shoes,3
+100,Sign up for gym,Personal,Medium,sign gym,4
